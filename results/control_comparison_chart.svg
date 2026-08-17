@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 516" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="700" height="516" fill="#fcfcfb"/>
+<line x1="200.0" y1="54.0" x2="200.0" y2="80.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="54.0" x2="288.9" y2="80.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="54.0" x2="377.8" y2="80.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="54.0" x2="466.7" y2="80.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="54.0" x2="555.6" y2="80.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="67.0" x2="565.5" y2="67.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="555.6" cy="67.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="565.5" cy="67.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="71.0" font-size="12" fill="#0b0b0b">P2 · Values</text>
+<circle cx="555.6" cy="56.0" r="2.4" fill="#898781"/>
+<line x1="200.0" y1="88.0" x2="200.0" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="88.0" x2="288.9" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="88.0" x2="377.8" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="88.0" x2="466.7" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="88.0" x2="555.6" y2="114.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="318.6" y1="101.0" x2="437.1" y2="101.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="318.6" cy="101.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="437.1" cy="101.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="105.0" font-size="12" fill="#0b0b0b">P1 · Identity</text>
+<line x1="200.0" y1="122.0" x2="200.0" y2="148.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="122.0" x2="288.9" y2="148.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="122.0" x2="377.8" y2="148.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="122.0" x2="466.7" y2="148.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="122.0" x2="555.6" y2="148.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="318.6" y1="135.0" x2="397.6" y2="135.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="318.6" cy="135.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="397.6" cy="135.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="139.0" font-size="12" fill="#0b0b0b">P2 · Identity</text>
+<line x1="200.0" y1="156.0" x2="200.0" y2="182.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="156.0" x2="288.9" y2="182.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="156.0" x2="377.8" y2="182.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="156.0" x2="466.7" y2="182.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="156.0" x2="555.6" y2="182.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="318.5" y1="169.0" x2="358.0" y2="169.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="318.5" cy="169.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="358.0" cy="169.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="173.0" font-size="12" fill="#0b0b0b">P2 · Social conflict</text>
+<line x1="200.0" y1="190.0" x2="200.0" y2="216.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="190.0" x2="288.9" y2="216.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="190.0" x2="377.8" y2="216.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="190.0" x2="466.7" y2="216.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="190.0" x2="555.6" y2="216.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="203.0" x2="328.4" y2="203.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="288.9" cy="203.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="328.4" cy="203.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="207.0" font-size="12" fill="#0b0b0b">P3 · Identity</text>
+<line x1="200.0" y1="224.0" x2="200.0" y2="250.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="224.0" x2="288.9" y2="250.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="224.0" x2="377.8" y2="250.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="224.0" x2="466.7" y2="250.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="224.0" x2="555.6" y2="250.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="229.6" y1="237.0" x2="318.5" y2="237.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="229.6" cy="237.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="318.5" cy="237.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="241.0" font-size="12" fill="#0b0b0b">P4 · Values</text>
+<line x1="200.0" y1="258.0" x2="200.0" y2="284.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="258.0" x2="288.9" y2="284.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="258.0" x2="377.8" y2="284.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="258.0" x2="466.7" y2="284.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="258.0" x2="555.6" y2="284.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="229.6" y1="271.0" x2="318.5" y2="271.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="229.6" cy="271.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="318.5" cy="271.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="275.0" font-size="12" fill="#0b0b0b">P4 · Identity</text>
+<line x1="200.0" y1="292.0" x2="200.0" y2="318.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="292.0" x2="288.9" y2="318.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="292.0" x2="377.8" y2="318.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="292.0" x2="466.7" y2="318.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="292.0" x2="555.6" y2="318.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="318.5" y1="305.0" x2="407.4" y2="305.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="407.4" cy="305.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="318.5" cy="305.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="309.0" font-size="12" fill="#0b0b0b">P1 · Values</text>
+<line x1="200.0" y1="326.0" x2="200.0" y2="352.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="326.0" x2="288.9" y2="352.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="326.0" x2="377.8" y2="352.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="326.0" x2="466.7" y2="352.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="326.0" x2="555.6" y2="352.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="259.3" y1="339.0" x2="288.9" y2="339.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="259.3" cy="339.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="288.9" cy="339.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="343.0" font-size="12" fill="#0b0b0b">P3 · Values</text>
+<line x1="200.0" y1="360.0" x2="200.0" y2="386.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="360.0" x2="288.9" y2="386.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="360.0" x2="377.8" y2="386.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="360.0" x2="466.7" y2="386.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="360.0" x2="555.6" y2="386.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="229.6" y1="373.0" x2="279.0" y2="373.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="229.6" cy="373.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="279.0" cy="373.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="377.0" font-size="12" fill="#0b0b0b">P1 · Social conflict</text>
+<line x1="200.0" y1="394.0" x2="200.0" y2="420.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="394.0" x2="288.9" y2="420.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="394.0" x2="377.8" y2="420.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="394.0" x2="466.7" y2="420.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="394.0" x2="555.6" y2="420.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="229.6" y1="407.0" x2="249.4" y2="407.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="229.6" cy="407.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="249.4" cy="407.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="411.0" font-size="12" fill="#0b0b0b">P4 · Social conflict</text>
+<line x1="200.0" y1="428.0" x2="200.0" y2="454.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="288.9" y1="428.0" x2="288.9" y2="454.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="377.8" y1="428.0" x2="377.8" y2="454.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="466.7" y1="428.0" x2="466.7" y2="454.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="555.6" y1="428.0" x2="555.6" y2="454.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="229.6" y1="441.0" x2="229.7" y2="441.0" stroke="#898781" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+<circle cx="229.7" cy="441.0" r="5.5" fill="#898781" stroke="#fcfcfb" stroke-width="1.6"/>
+<circle cx="229.6" cy="441.0" r="5.5" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="1.6"/>
+<text x="0" y="445.0" font-size="12" fill="#0b0b0b">P3 · Social conflict</text>
+<text x="200.0" y="40.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.0</text>
+<text x="288.9" y="40.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.1</text>
+<text x="377.8" y="40.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.2</text>
+<text x="466.7" y="40.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.3</text>
+<text x="555.6" y="40.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.4</text>
+<text x="200" y="24.0" font-size="10.5" fill="#898781">|Δp| (magnitude of effect)</text>
+<line x1="0" y1="478.0" x2="700" y2="478.0" stroke="#e1e0d9" stroke-width="1"/>
+<circle cx="8" cy="494.0" r="5" fill="#898781"/>
+<text x="20" y="498.0" font-size="11" fill="#898781">neutral-history control</text>
+<circle cx="200" cy="494.0" r="5" fill="#4a3aa7"/>
+<text x="212" y="498.0" font-size="11" fill="#898781">mean of real persona→persona transitions into this cell</text>
+<circle cx="686" cy="483.0" r="2.4" fill="#898781"/>
+<text x="676" y="498.0" font-size="10.5" fill="#898781" text-anchor="end">= control itself FDR-significant</text>
+</svg>

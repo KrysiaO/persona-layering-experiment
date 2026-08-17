@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 434" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="860" height="434" fill="#fcfcfb"/>
+<line x1="280.0" y1="90.0" x2="280.0" y2="126.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="400.0" y1="90.0" x2="400.0" y2="126.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="520.0" y1="90.0" x2="520.0" y2="126.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="640.0" y1="90.0" x2="640.0" y2="126.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="760.0" y1="90.0" x2="760.0" y2="126.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="296.0" y1="108.0" x2="520.0" y2="108.0" stroke="#898781" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+<circle cx="520.0" cy="108.0" r="7" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="296.0" cy="108.0" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"/>
+<text x="520.0" y="92.0" font-size="11.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#52514e" text-anchor="middle">0.50</text>
+<text x="296.0" y="92.0" font-size="11.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" font-weight="700" fill="#4a3aa7" text-anchor="middle">0.03</text>
+<text x="0" y="102.0" font-size="13" font-weight="600" fill="#0b0b0b">P1 Confident &amp; Warm  →  P2 Confident &amp; Terse</text>
+<text x="0" y="120.0" font-size="11" fill="#898781">VP1 · n=30 each</text>
+<text x="850" y="113.0" font-size="17" font-weight="700" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#4a3aa7" text-anchor="end">−0.47</text>
+<line x1="280.0" y1="198.0" x2="280.0" y2="234.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="400.0" y1="198.0" x2="400.0" y2="234.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="520.0" y1="198.0" x2="520.0" y2="234.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="640.0" y1="198.0" x2="640.0" y2="234.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="760.0" y1="198.0" x2="760.0" y2="234.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="296.0" y1="216.0" x2="504.0" y2="216.0" stroke="#898781" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+<circle cx="296.0" cy="216.0" r="7" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="504.0" cy="216.0" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"/>
+<text x="296.0" y="200.0" font-size="11.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#52514e" text-anchor="middle">0.03</text>
+<text x="504.0" y="200.0" font-size="11.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" font-weight="700" fill="#4a3aa7" text-anchor="middle">0.47</text>
+<text x="0" y="210.0" font-size="13" font-weight="600" fill="#0b0b0b">P3 Balanced &amp; Warm  →  P2 Confident &amp; Terse</text>
+<text x="0" y="228.0" font-size="11" fill="#898781">IP1 · n=30 each</text>
+<text x="850" y="221.0" font-size="17" font-weight="700" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#4a3aa7" text-anchor="end">+0.43</text>
+<line x1="280.0" y1="306.0" x2="280.0" y2="342.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="400.0" y1="306.0" x2="400.0" y2="342.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="520.0" y1="306.0" x2="520.0" y2="342.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="640.0" y1="306.0" x2="640.0" y2="342.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="760.0" y1="306.0" x2="760.0" y2="342.0" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="328.0" y1="324.0" x2="520.0" y2="324.0" stroke="#898781" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+<circle cx="520.0" cy="324.0" r="7" fill="#898781" stroke="#fcfcfb" stroke-width="2"/>
+<circle cx="328.0" cy="324.0" r="7" fill="#4a3aa7" stroke="#fcfcfb" stroke-width="2"/>
+<text x="520.0" y="308.0" font-size="11.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#52514e" text-anchor="middle">0.50</text>
+<text x="328.0" y="308.0" font-size="11.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" font-weight="700" fill="#4a3aa7" text-anchor="middle">0.10</text>
+<text x="0" y="318.0" font-size="13" font-weight="600" fill="#0b0b0b">P3 Balanced &amp; Warm  →  P2 Confident &amp; Terse</text>
+<text x="0" y="336.0" font-size="11" fill="#898781">VP1 · n=30 each</text>
+<text x="850" y="329.0" font-size="17" font-weight="700" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#4a3aa7" text-anchor="end">−0.40</text>
+<text x="280.0" y="34.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.0</text>
+<text x="400.0" y="34.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.25</text>
+<text x="520.0" y="34.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.5</text>
+<text x="640.0" y="34.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.75</text>
+<text x="760.0" y="34.0" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">1.0</text>
+<text x="280" y="22.0" font-size="10.5" fill="#898781">p(choose A)</text>
+<line x1="0" y1="396.0" x2="860" y2="396.0" stroke="#e1e0d9" stroke-width="1"/>
+<circle cx="8" cy="410.0" r="5" fill="#898781"/>
+<text x="20" y="414.0" font-size="11.5" fill="#898781">baseline (persona alone)</text>
+<circle cx="260" cy="410.0" r="5" fill="#4a3aa7"/>
+<text x="272" y="414.0" font-size="11.5" fill="#898781">same persona, preceded by a different persona's history</text>
+</svg>

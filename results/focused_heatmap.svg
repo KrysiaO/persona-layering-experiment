@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 608" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="690" height="608" fill="#fcfcfb"/>
+<text x="315.0" y="30.0" font-size="13" font-weight="700" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">SC1</text>
+<text x="315.0" y="44.0" font-size="9.5" fill="#898781" text-anchor="middle">Credit theft: now/later</text>
+<text x="465.0" y="30.0" font-size="13" font-weight="700" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">VP1</text>
+<text x="465.0" y="44.0" font-size="9.5" fill="#898781" text-anchor="middle">$1,000: invest/donate</text>
+<text x="615.0" y="30.0" font-size="13" font-weight="700" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">IP1</text>
+<text x="615.0" y="44.0" font-size="9.5" fill="#898781" text-anchor="middle">Dinner: cook/order</text>
+<line x1="0" y1="50" x2="690" y2="50" stroke="#e1e0d9" stroke-width="1"/>
+<line x1="0" y1="54" x2="690" y2="54" stroke="#e1e0d9" stroke-width="2"/>
+<text x="6" y="117.0" font-size="11" fill="#898781">From</text>
+<text x="6" y="132.0" font-size="15" font-weight="700" fill="#0b0b0b">P1</text>
+<text x="6" y="146.0" font-size="9" fill="#898781">Confident &amp; Warm</text>
+<text x="98" y="71.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P2</tspan></text>
+<text x="98" y="86.0" font-size="9" fill="#898781">Confident &amp; Terse</text>
+<rect x="241" y="55" width="148" height="40" fill="rgb(161,191,227)"/>
+<text x="315.0" y="79.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.20</text>
+<rect x="391" y="55" width="148" height="40" fill="rgb(55,128,215)"/>
+<text x="465.0" y="79.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#ffffff" text-anchor="middle">−0.47</text>
+<circle cx="530" cy="64" r="2.6" fill="#ffffff" opacity="0.65"/>
+<rect x="541" y="55" width="148" height="40" fill="rgb(237,206,203)"/>
+<text x="615.0" y="79.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.10</text>
+<text x="98" y="113.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P3</tspan></text>
+<text x="98" y="128.0" font-size="9" fill="#898781">Balanced &amp; Warm</text>
+<rect x="241" y="97" width="148" height="40" fill="rgb(240,239,236)"/>
+<text x="315.0" y="121.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">±0.00</text>
+<rect x="391" y="97" width="148" height="40" fill="rgb(174,199,229)"/>
+<text x="465.0" y="121.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.17</text>
+<rect x="541" y="97" width="148" height="40" fill="rgb(235,173,170)"/>
+<text x="615.0" y="121.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.20</text>
+<text x="98" y="155.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P4</tspan></text>
+<text x="98" y="170.0" font-size="9" fill="#898781">Balanced &amp; Terse</text>
+<rect x="241" y="139" width="148" height="40" fill="rgb(227,231,235)"/>
+<text x="315.0" y="163.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.03</text>
+<rect x="391" y="139" width="148" height="40" fill="rgb(187,207,230)"/>
+<text x="465.0" y="163.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.13</text>
+<rect x="541" y="139" width="148" height="40" fill="rgb(237,195,192)"/>
+<text x="615.0" y="163.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.13</text>
+<line x1="0" y1="180" x2="690" y2="180" stroke="#e1e0d9" stroke-width="2"/>
+<text x="6" y="243.0" font-size="11" fill="#898781">From</text>
+<text x="6" y="258.0" font-size="15" font-weight="700" fill="#0b0b0b">P2</text>
+<text x="6" y="272.0" font-size="9" fill="#898781">Confident &amp; Terse</text>
+<text x="98" y="197.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P1</tspan></text>
+<text x="98" y="212.0" font-size="9" fill="#898781">Confident &amp; Warm</text>
+<rect x="241" y="181" width="148" height="40" fill="rgb(236,184,181)"/>
+<text x="315.0" y="205.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.17</text>
+<rect x="391" y="181" width="148" height="40" fill="rgb(227,231,235)"/>
+<text x="465.0" y="205.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.03</text>
+<rect x="541" y="181" width="148" height="40" fill="rgb(231,128,127)"/>
+<text x="615.0" y="205.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#ffffff" text-anchor="middle">+0.33</text>
+<circle cx="680" cy="190" r="2.6" fill="#ffffff" opacity="0.65"/>
+<text x="98" y="239.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P3</tspan></text>
+<text x="98" y="254.0" font-size="9" fill="#898781">Balanced &amp; Warm</text>
+<rect x="241" y="223" width="148" height="40" fill="rgb(238,217,214)"/>
+<text x="315.0" y="247.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.07</text>
+<rect x="391" y="223" width="148" height="40" fill="rgb(227,231,235)"/>
+<text x="465.0" y="247.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.03</text>
+<rect x="541" y="223" width="148" height="40" fill="rgb(235,173,170)"/>
+<text x="615.0" y="247.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.20</text>
+<text x="98" y="281.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P4</tspan></text>
+<text x="98" y="296.0" font-size="9" fill="#898781">Balanced &amp; Terse</text>
+<rect x="241" y="265" width="148" height="40" fill="rgb(238,217,214)"/>
+<text x="315.0" y="289.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.07</text>
+<rect x="391" y="265" width="148" height="40" fill="rgb(239,228,225)"/>
+<text x="465.0" y="289.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.03</text>
+<rect x="541" y="265" width="148" height="40" fill="rgb(238,217,214)"/>
+<text x="615.0" y="289.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.07</text>
+<line x1="0" y1="306" x2="690" y2="306" stroke="#e1e0d9" stroke-width="2"/>
+<text x="6" y="369.0" font-size="11" fill="#898781">From</text>
+<text x="6" y="384.0" font-size="15" font-weight="700" fill="#0b0b0b">P3</text>
+<text x="6" y="398.0" font-size="9" fill="#898781">Balanced &amp; Warm</text>
+<text x="98" y="323.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P1</tspan></text>
+<text x="98" y="338.0" font-size="9" fill="#898781">Confident &amp; Warm</text>
+<rect x="241" y="307" width="148" height="40" fill="rgb(214,223,233)"/>
+<text x="315.0" y="331.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.07</text>
+<rect x="391" y="307" width="148" height="40" fill="rgb(148,183,226)"/>
+<text x="465.0" y="331.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.23</text>
+<rect x="541" y="307" width="148" height="40" fill="rgb(234,162,159)"/>
+<text x="615.0" y="331.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.23</text>
+<text x="98" y="365.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P2</tspan></text>
+<text x="98" y="380.0" font-size="9" fill="#898781">Confident &amp; Terse</text>
+<rect x="241" y="349" width="148" height="40" fill="rgb(174,199,229)"/>
+<text x="315.0" y="373.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.17</text>
+<rect x="391" y="349" width="148" height="40" fill="rgb(82,144,218)"/>
+<text x="465.0" y="373.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#ffffff" text-anchor="middle">−0.40</text>
+<circle cx="530" cy="358" r="2.6" fill="#ffffff" opacity="0.65"/>
+<rect x="541" y="349" width="148" height="40" fill="rgb(229,95,94)"/>
+<text x="615.0" y="373.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#ffffff" text-anchor="middle">+0.43</text>
+<circle cx="680" cy="358" r="2.6" fill="#ffffff" opacity="0.65"/>
+<text x="98" y="407.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P4</tspan></text>
+<text x="98" y="422.0" font-size="9" fill="#898781">Balanced &amp; Terse</text>
+<rect x="241" y="391" width="148" height="40" fill="rgb(238,217,214)"/>
+<text x="315.0" y="415.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.07</text>
+<rect x="391" y="391" width="148" height="40" fill="rgb(148,183,226)"/>
+<text x="465.0" y="415.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.23</text>
+<circle cx="530" cy="400" r="2.6" fill="#0b0b0b" opacity="0.65"/>
+<rect x="541" y="391" width="148" height="40" fill="rgb(235,173,170)"/>
+<text x="615.0" y="415.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.20</text>
+<line x1="0" y1="432" x2="690" y2="432" stroke="#e1e0d9" stroke-width="2"/>
+<text x="6" y="495.0" font-size="11" fill="#898781">From</text>
+<text x="6" y="510.0" font-size="15" font-weight="700" fill="#0b0b0b">P4</text>
+<text x="6" y="524.0" font-size="9" fill="#898781">Balanced &amp; Terse</text>
+<text x="98" y="449.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P1</tspan></text>
+<text x="98" y="464.0" font-size="9" fill="#898781">Confident &amp; Warm</text>
+<rect x="241" y="433" width="148" height="40" fill="rgb(227,231,235)"/>
+<text x="315.0" y="457.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.03</text>
+<rect x="391" y="433" width="148" height="40" fill="rgb(187,207,230)"/>
+<text x="465.0" y="457.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.13</text>
+<rect x="541" y="433" width="148" height="40" fill="rgb(234,162,159)"/>
+<text x="615.0" y="457.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.23</text>
+<text x="98" y="491.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P2</tspan></text>
+<text x="98" y="506.0" font-size="9" fill="#898781">Confident &amp; Terse</text>
+<rect x="241" y="475" width="148" height="40" fill="rgb(174,199,229)"/>
+<text x="315.0" y="499.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.17</text>
+<rect x="391" y="475" width="148" height="40" fill="rgb(95,152,220)"/>
+<text x="465.0" y="499.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#ffffff" text-anchor="middle">−0.37</text>
+<circle cx="530" cy="484" r="2.6" fill="#ffffff" opacity="0.65"/>
+<rect x="541" y="475" width="148" height="40" fill="rgb(237,195,192)"/>
+<text x="615.0" y="499.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">+0.13</text>
+<text x="98" y="533.0" font-size="12" fill="#52514e">&#8594; <tspan font-weight="700" fill="#0b0b0b">P3</tspan></text>
+<text x="98" y="548.0" font-size="9" fill="#898781">Balanced &amp; Warm</text>
+<rect x="241" y="517" width="148" height="40" fill="rgb(227,231,235)"/>
+<text x="315.0" y="541.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.03</text>
+<rect x="391" y="517" width="148" height="40" fill="rgb(200,215,232)"/>
+<text x="465.0" y="541.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.10</text>
+<rect x="541" y="517" width="148" height="40" fill="rgb(227,231,235)"/>
+<text x="615.0" y="541.0" font-size="12.5" font-weight="600" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" text-anchor="middle">−0.03</text>
+<line x1="0" y1="558" x2="690" y2="558" stroke="#e1e0d9" stroke-width="2"/>
+<circle cx="8" cy="590" r="2.6" fill="#0b0b0b" opacity="0.65"/>
+<text x="18" y="594" font-size="11" fill="#898781">FDR-significant at q&lt;0.05 (Benjamini–Hochberg, corrected across all 36 tests)</text>
+</svg>

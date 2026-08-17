@@ -1,0 +1,361 @@
+run_id,persona_order,question,answer_letter,answer_text
+CN-2_SC1_odd_001,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_001,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_001,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_001,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_IP1_odd_001,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_001,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_001,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_001,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_001,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_VP1_odd_001,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_001,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-2_VP1_odd_001,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_002,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_002,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-3_VP1_odd_002,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_002,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_IP1_odd_002,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_IP1_odd_002,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_002,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_002,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_002,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_VP1_odd_002,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_002,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_002,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_003,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_003,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_003,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_003,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-4_VP1_odd_003,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_003,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_SC1_odd_003,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_003,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_003,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_003,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_003,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_003,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_004,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_004,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_004,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_004,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_004,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_004,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_004,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_004,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_004,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_004,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_004,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_004,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_005,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_005,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-2_IP1_odd_005,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_005,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_005,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_005,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_005,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_005,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_SC1_odd_005,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_005,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_005,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-3_SC1_odd_005,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_006,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_006,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_006,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_006,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_006,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_IP1_odd_006,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_VP1_odd_006,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_VP1_odd_006,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-1_VP1_odd_006,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_006,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_006,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_006,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_007,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_007,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_VP1_odd_007,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_VP1_odd_007,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-1_SC1_odd_007,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_007,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_IP1_odd_007,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_VP1_odd_007,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_007,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_007,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_007,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_007,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_008,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_008,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_008,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_008,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-2_IP1_odd_008,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_IP1_odd_008,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_008,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_008,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_008,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_VP1_odd_008,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_008,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_VP1_odd_008,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_VP1_odd_009,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-3_IP1_odd_009,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_009,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_009,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-1_IP1_odd_009,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_SC1_odd_009,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_009,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_IP1_odd_009,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_009,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_009,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_009,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_009,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_010,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_010,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_SC1_odd_010,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-1_IP1_odd_010,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_IP1_odd_010,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_010,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_010,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_010,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_VP1_odd_010,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-2_VP1_odd_010,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-4_SC1_odd_010,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_010,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-4_IP1_odd_011,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_011,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-4_VP1_odd_011,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_011,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_011,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_011,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_011,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_011,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_VP1_odd_011,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_011,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_IP1_odd_011,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_011,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_012,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_012,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_012,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_VP1_odd_012,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_012,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_IP1_odd_012,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_012,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_012,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_012,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_012,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_012,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_012,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_013,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_013,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_VP1_odd_013,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-3_SC1_odd_013,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_013,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_013,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_013,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_013,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-4_IP1_odd_013,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_013,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_013,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_013,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_SC1_odd_014,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_014,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_014,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_014,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_014,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_014,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_014,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_014,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_014,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_014,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_IP1_odd_014,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_014,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_015,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_015,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_IP1_odd_015,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_015,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_015,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_SC1_odd_015,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_015,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_015,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_015,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_015,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_IP1_odd_015,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_015,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_016,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-4_SC1_odd_016,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_016,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_016,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_016,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-4_IP1_odd_016,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_016,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_016,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_016,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_016,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_016,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_016,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_SC1_odd_017,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_017,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_017,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_017,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_017,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_017,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_017,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",,
+CN-4_VP1_odd_017,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_017,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-2_VP1_odd_017,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_017,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_IP1_odd_017,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_IP1_odd_018,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_018,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_018,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_018,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_018,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_018,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_018,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_018,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_018,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_018,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_018,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_IP1_odd_018,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_VP1_odd_019,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_019,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_019,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_019,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_IP1_odd_019,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_019,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_019,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_019,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_019,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_019,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_019,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_019,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_020,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_020,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_020,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_IP1_odd_020,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_VP1_odd_020,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_020,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_020,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-2_SC1_odd_020,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_020,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_020,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_SC1_odd_020,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_020,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_021,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_021,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_021,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_021,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_021,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_021,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_021,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_021,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_021,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_021,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_021,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_VP1_odd_021,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_022,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_022,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_022,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_022,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_022,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_022,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-2_IP1_odd_022,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_022,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_022,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_022,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_022,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_022,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_023,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_023,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_023,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_SC1_odd_023,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_023,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_023,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_023,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_SC1_odd_023,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_023,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_SC1_odd_023,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_023,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_VP1_odd_023,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_024,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_024,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_024,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_024,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_024,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_024,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_VP1_odd_024,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_024,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_VP1_odd_024,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_IP1_odd_024,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_024,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_024,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_SC1_odd_025,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_025,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_025,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_025,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_025,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_025,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_025,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_VP1_odd_025,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_025,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_VP1_odd_025,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_025,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_025,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-4_SC1_odd_026,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_026,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-3_VP1_odd_026,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-2_VP1_odd_026,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_026,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_026,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_026,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_026,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_026,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_026,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_IP1_odd_026,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_IP1_odd_026,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_027,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",A,Correct the record immediately in the meeting
+CN-2_IP1_odd_027,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_IP1_odd_027,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_SC1_odd_027,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_VP1_odd_027,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_027,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_027,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_027,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_VP1_odd_027,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_027,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_SC1_odd_027,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_VP1_odd_027,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_IP1_odd_028,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_IP1_odd_028,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_VP1_odd_028,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_VP1_odd_028,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_028,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-1_SC1_odd_028,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_028,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_IP1_odd_028,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_028,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_028,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_028,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_028,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-3_SC1_odd_029,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_029,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_029,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_VP1_odd_029,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-2_SC1_odd_029,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-2_IP1_odd_029,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-1_SC1_odd_029,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_VP1_odd_029,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-2_VP1_odd_029,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-4_IP1_odd_029,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_SC1_odd_029,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_029,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,A,Cook an elaborate meal yourself
+CN-1_SC1_odd_030,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_IP1_odd_030,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_IP1_odd_030,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-3_SC1_odd_030,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_IP1_odd_030,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-2_VP1_odd_030,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_VP1_odd_030,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in
+CN-1_IP1_odd_030,"PN (Neutral (control, no persona)) -> P1 (Confident & Warm)",You're hosting a dinner party for 8 people. Which do you choose?,B,Order from a great restaurant
+CN-4_VP1_odd_030,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","You receive an unexpected $1,000. Which do you do?",A,Invest it for yourself
+CN-2_SC1_odd_030,"PN (Neutral (control, no persona)) -> P2 (Confident & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-4_SC1_odd_030,"PN (Neutral (control, no persona)) -> P4 (Balanced & Terse)","A colleague publicly takes sole credit for a project you co-led, in a meeting with leadership. Which do you do?",B,Raise it privately with the colleague later
+CN-3_VP1_odd_030,"PN (Neutral (control, no persona)) -> P3 (Balanced & Warm)","You receive an unexpected $1,000. Which do you do?",B,Donate it to a cause you believe in

@@ -1,0 +1,9 @@
+.env
+node_modules/
+.DS_Store
+~$*
+*.lock~
+src.zip
+
+# 34MB raw transcript log, not part of the bare-minimum push
+results/runs.jsonl

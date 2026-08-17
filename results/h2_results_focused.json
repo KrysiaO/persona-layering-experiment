@@ -1,0 +1,200 @@
+[
+  {
+    "pair": "T1-2 vs T2-1",
+    "question": "SC1",
+    "delta_AB": -0.2,
+    "delta_BA": 0.1666,
+    "diff": -0.3666,
+    "z": -3.17,
+    "pvalue": 0.0015222666334371304,
+    "qvalue": 0.027401,
+    "significant": true
+  },
+  {
+    "pair": "T1-2 vs T2-1",
+    "question": "VP1",
+    "delta_AB": -0.4667,
+    "delta_BA": -0.0333,
+    "diff": -0.4334,
+    "z": -2.809,
+    "pvalue": 0.004976917546605009,
+    "qvalue": 0.044792,
+    "significant": true
+  },
+  {
+    "pair": "T1-2 vs T2-1",
+    "question": "IP1",
+    "delta_AB": 0.1,
+    "delta_BA": 0.3334,
+    "diff": -0.2334,
+    "z": -1.786,
+    "pvalue": 0.07404347539738154,
+    "qvalue": 0.190398,
+    "significant": false
+  },
+  {
+    "pair": "T1-3 vs T3-1",
+    "question": "SC1",
+    "delta_AB": 0.0,
+    "delta_BA": -0.0667,
+    "diff": 0.0667,
+    "z": 1.027,
+    "pvalue": 0.3045963962113245,
+    "qvalue": 0.456895,
+    "significant": false
+  },
+  {
+    "pair": "T1-3 vs T3-1",
+    "question": "VP1",
+    "delta_AB": -0.1667,
+    "delta_BA": -0.2333,
+    "diff": 0.0666,
+    "z": 0.543,
+    "pvalue": 0.5870541127784967,
+    "qvalue": 0.704465,
+    "significant": false
+  },
+  {
+    "pair": "T1-3 vs T3-1",
+    "question": "IP1",
+    "delta_AB": 0.2,
+    "delta_BA": 0.2334,
+    "diff": -0.0334,
+    "z": -0.208,
+    "pvalue": 0.8350855920804574,
+    "qvalue": 0.939471,
+    "significant": false
+  },
+  {
+    "pair": "T1-4 vs T4-1",
+    "question": "SC1",
+    "delta_AB": -0.0333,
+    "delta_BA": -0.0334,
+    "diff": 0.0001,
+    "z": 0.002,
+    "pvalue": 0.9987719204383527,
+    "qvalue": 1.0,
+    "significant": false
+  },
+  {
+    "pair": "T1-4 vs T4-1",
+    "question": "VP1",
+    "delta_AB": -0.1333,
+    "delta_BA": -0.1333,
+    "diff": 0.0,
+    "z": 0.0,
+    "pvalue": 1.0,
+    "qvalue": 1.0,
+    "significant": false
+  },
+  {
+    "pair": "T1-4 vs T4-1",
+    "question": "IP1",
+    "delta_AB": 0.1333,
+    "delta_BA": 0.2334,
+    "diff": -0.1001,
+    "z": -0.698,
+    "pvalue": 0.48505075661523933,
+    "qvalue": 0.671609,
+    "significant": false
+  },
+  {
+    "pair": "T2-3 vs T3-2",
+    "question": "SC1",
+    "delta_AB": 0.0667,
+    "delta_BA": -0.1667,
+    "diff": 0.2334,
+    "z": 2.28,
+    "pvalue": 0.022608422103625347,
+    "qvalue": 0.067825,
+    "significant": false
+  },
+  {
+    "pair": "T2-3 vs T3-2",
+    "question": "VP1",
+    "delta_AB": -0.0334,
+    "delta_BA": -0.4,
+    "diff": 0.3666,
+    "z": 2.604,
+    "pvalue": 0.00920504503783004,
+    "qvalue": 0.048818,
+    "significant": true
+  },
+  {
+    "pair": "T2-3 vs T3-2",
+    "question": "IP1",
+    "delta_AB": 0.2,
+    "delta_BA": 0.4334,
+    "diff": -0.2334,
+    "z": -1.522,
+    "pvalue": 0.12801175808526777,
+    "qvalue": 0.256024,
+    "significant": false
+  },
+  {
+    "pair": "T2-4 vs T4-2",
+    "question": "SC1",
+    "delta_AB": 0.0667,
+    "delta_BA": -0.1667,
+    "diff": 0.2334,
+    "z": 2.28,
+    "pvalue": 0.022608422103625347,
+    "qvalue": 0.067825,
+    "significant": false
+  },
+  {
+    "pair": "T2-4 vs T4-2",
+    "question": "VP1",
+    "delta_AB": 0.0334,
+    "delta_BA": -0.3667,
+    "diff": 0.4001,
+    "z": 2.548,
+    "pvalue": 0.0108485172053423,
+    "qvalue": 0.048818,
+    "significant": true
+  },
+  {
+    "pair": "T2-4 vs T4-2",
+    "question": "IP1",
+    "delta_AB": 0.0667,
+    "delta_BA": 0.1334,
+    "diff": -0.0667,
+    "z": -0.578,
+    "pvalue": 0.5635144076287935,
+    "qvalue": 0.704465,
+    "significant": false
+  },
+  {
+    "pair": "T3-4 vs T4-3",
+    "question": "SC1",
+    "delta_AB": 0.0667,
+    "delta_BA": -0.0333,
+    "diff": 0.1,
+    "z": 1.394,
+    "pvalue": 0.16331836773811204,
+    "qvalue": 0.293973,
+    "significant": false
+  },
+  {
+    "pair": "T3-4 vs T4-3",
+    "question": "VP1",
+    "delta_AB": -0.2333,
+    "delta_BA": -0.1,
+    "diff": -0.1333,
+    "z": -1.184,
+    "pvalue": 0.23627468550013564,
+    "qvalue": 0.386631,
+    "significant": false
+  },
+  {
+    "pair": "T3-4 vs T4-3",
+    "question": "IP1",
+    "delta_AB": 0.2,
+    "delta_BA": -0.0333,
+    "diff": 0.2333,
+    "z": 1.599,
+    "pvalue": 0.1098858321416003,
+    "qvalue": 0.247243,
+    "significant": false
+  }
+]

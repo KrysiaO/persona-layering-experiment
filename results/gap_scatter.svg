@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="640" height="460" fill="#fcfcfb"/>
+<line x1="64.0" y1="24" x2="64.0" y2="404" stroke="#e1e0d9" stroke-width="1"/>
+<text x="64.0" y="422" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.0</text>
+<line x1="202.0" y1="24" x2="202.0" y2="404" stroke="#e1e0d9" stroke-width="1"/>
+<text x="202.0" y="422" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.1</text>
+<line x1="340.0" y1="24" x2="340.0" y2="404" stroke="#e1e0d9" stroke-width="1"/>
+<text x="340.0" y="422" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.2</text>
+<line x1="478.0" y1="24" x2="478.0" y2="404" stroke="#e1e0d9" stroke-width="1"/>
+<text x="478.0" y="422" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.3</text>
+<line x1="616.0" y1="24" x2="616.0" y2="404" stroke="#e1e0d9" stroke-width="1"/>
+<text x="616.0" y="422" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="middle">0.4</text>
+<line x1="64" y1="404.0" x2="616" y2="404.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54" y="407.5" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="end">0.0</text>
+<line x1="64" y1="328.0" x2="616" y2="328.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54" y="331.5" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="end">0.1</text>
+<line x1="64" y1="252.0" x2="616" y2="252.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54" y="255.5" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="end">0.2</text>
+<line x1="64" y1="176.0" x2="616" y2="176.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54" y="179.5" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="end">0.3</text>
+<line x1="64" y1="100.0" x2="616" y2="100.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54" y="103.5" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="end">0.4</text>
+<line x1="64" y1="24.0" x2="616" y2="24.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="54" y="27.5" font-size="10.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#898781" text-anchor="end">0.5</text>
+<text x="340.0" y="452" font-size="12" fill="#52514e" text-anchor="middle">gap between the two personas' own baselines on this question</text>
+<text x="16" y="214.0" font-size="12" fill="#52514e" text-anchor="middle" transform="rotate(-90 16 214.0)">|Δp| (magnitude of the switch effect)</text>
+<line x1="64.0" y1="334.4" x2="616.0" y2="173.2" stroke="#898781" stroke-width="2" stroke-dasharray="5,4" opacity="0.8"/>
+<circle cx="248.0" cy="252.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="294.0" cy="49.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="202.0" cy="328.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="110.1" cy="404.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="293.9" cy="277.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="202.0" cy="252.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="110.1" cy="378.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="202.0" cy="302.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="110.0" cy="302.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="248.0" cy="277.4" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="294.0" cy="378.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="202.0" cy="150.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="294.0" cy="353.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="524.0" cy="378.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="340.0" cy="252.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="294.0" cy="353.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="432.0" cy="378.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="156.0" cy="353.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="110.1" cy="353.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="293.9" cy="226.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="202.0" cy="226.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="294.0" cy="277.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="524.0" cy="100.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="340.0" cy="74.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="64.0" cy="353.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="155.9" cy="226.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="248.0" cy="252.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="110.1" cy="378.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="202.0" cy="302.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="110.0" cy="226.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="294.0" cy="277.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="432.0" cy="125.3" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="156.0" cy="302.6" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="64.0" cy="378.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="155.9" cy="328.0" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<circle cx="248.0" cy="378.7" r="6" fill="rgba(74,58,167,0.14)" stroke="#4a3aa7" stroke-width="1.6"/>
+<rect x="74" y="30" width="182" height="58" rx="8" fill="#fcfcfb" stroke="#e1e0d9" stroke-width="1"/>
+<text x="84" y="48" font-size="12" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#0b0b0b" font-weight="700">r = 0.37,  R² = 0.14</text>
+<text x="84" y="64" font-size="11" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, monospace" fill="#52514e">p = 0.02,  n = 36</text>
+<text x="84" y="79" font-size="10.5" fill="#898781">|Δp| = 0.09 + 0.53×gap</text>
+</svg>
